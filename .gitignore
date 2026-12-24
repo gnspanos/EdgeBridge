@@ -1,0 +1,8 @@
+*.dll
+*.exe
+*.nupkg
+*.pdb
+*.zip
+.vs/
+bin/
+obj/
