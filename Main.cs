@@ -7,7 +7,7 @@ using System.Runtime.InteropServices;
 
 [assembly: AssemblyTitle("EdgeBridge")]
 [assembly: AssemblyDescription("USB DualSense Edge to Xbox 360")]
-[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.1.1.0")]
 [assembly: AssemblyProduct("EdgeBridge")]
 [assembly: AssemblyCopyright("Copyright 2026 gnspanos")]
 namespace EdgeBridge {

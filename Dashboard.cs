@@ -68,7 +68,7 @@ namespace EdgeBridge {
                 if(bridge.Requested || frame.Output) bridge.Requested=false;
                 else if(installed&&frame.Connected) bridge.Requested=true;
                 else MessageBox.Show(this,installed?"Connect the controller with a USB data cable. If HidHide is enabled, make sure EdgeBridge can see the controller.":
-                "USB preview works on its own. Xbox output needs the ViGEmBus virtual gamepad driver. This app does not install drivers.\n\nViGEmBus is retired. If you choose to use it, see the setup notes included with EdgeBridge.","Xbox output",MessageBoxButtons.OK,MessageBoxIcon.Information);
+                "USB preview works on its own. Xbox output needs ViGEmBus. Run EdgeBridge Setup to install the driver.\n\nViGEmBus is retired. Setup uses the final official release and requires administrator approval for the driver.","Xbox output",MessageBoxButtons.OK,MessageBoxIcon.Information);
                 UpdateState();};
             refresh.Tick+=(s,e)=>UpdateState();
             UpdateState();refresh.Start();
